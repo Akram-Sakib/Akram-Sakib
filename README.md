@@ -4,9 +4,9 @@
 
 Skills: PRISMA / POSTGRESQL/ EXPRESS/ MONGODB/ REACT / REDUX / NEXT JS / FIREBASE / JAVASCRIPT
 
-- 🌱 I’m currently learning how to build something
+- 🌱 I’m currently learning how to do marketting something
 - 💬 Ask me about Web Development
-- 🥅 2026 Goals: Try to create something as a Indie developer
+- 🥅 2027 Goals: Try to create something as a Indie developer
 - 📫 How to reach me: sayedakramsakib@gmaill.com 
 
 <div align="left">
